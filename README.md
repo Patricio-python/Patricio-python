@@ -1,64 +1,44 @@
-<h1>👋 Olá, eu sou o Patricio!</h1>
+# Olá, eu sou o Luiz Patricio 👋
 
-Sou um desenvolvedor focado em Python, sempre buscando aprender novas ferramentas por meio da prática. Meu estilo de aprendizado é orientado a projetos: sempre que descubro uma nova tecnologia, crio algo com ela para explorar suas possibilidades. 
-Atualmente, estou expandindo meus conhecimentos em HTML/CSS para melhorar minhas habilidades em Web Design e me preparar para aprender Django futuramente.
+Desenvolvedor **Python** com foco em arquitetura back-end, persistência e segurança de dados, e construção de interfaces. Atualmente estou expandindo minha stack para o **Desenvolvimento Web Full Stack** (integrando back-end Python com tecnologias front-end modernas).
 
-<h2>🚀 Tecnologias & Ferramentas</h2> <br>
-<h3>💻 Linguagens:</h3>
+Meu foco é escrever código limpo (princípios DRY e Clean Code), seguro contra vulnerabilidades e orientado à resolução de problemas reais.
 
-🐍 Python <br>
-🎨 HTML/CSS <br>
-🔐 Banco de dados: MySQL <br>
+---
 
-<h3>🎓 Certificações & Cursos:</h3>
+### 🛠 Stack & Ferramentas
 
-[![Python Essentials 2](https://images.credly.com/size/110x110/images/3f802526-7274-4230-91ab-f6d1a35340e6/image.png)](https://www.credly.com/badges/d973351f-f16d-471b-bbeb-ff14438d7c33/public_url)
-<a href="https://www.credly.com/badges/394b42b3-bf61-42e4-a6bb-1ab3d4a32ea9/public_url" target="_blank">
-  <img src="https://images.credly.com/images/b1c17d0c-e76b-45fc-9b28-87b01ae1caf3/blob" alt="HTML Essentials" width="110" height="110">
-</a>
-[![CSS Essentials](https://images.credly.com/size/110x110/images/bd2bba36-66ad-4de2-9d91-e29433e51a16/blob)](https://www.credly.com/badges/9a4ccdf2-614c-42d7-a63f-75df03513026/public_url)
-[![CCNA: Introduction to Networks](https://images.credly.com/size/110x110/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png)](https://www.credly.com/badges/30b4e723-2648-4264-9a33-ba0df3a90676/public_url) 
-[![CyberOps Associate](https://images.credly.com/size/110x110/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png)](https://www.credly.com/badges/5af6e85b-2373-4c81-a6d7-937a51aed077/public_url)
+* **Back-end & Scripting:** Python 3, Criação de Módulos/Bibliotecas, Automação, Subprocess/OS
+* **Banco de Dados & Segurança:** MySQL, SQLite3, SQLCipher (criptografia de dados), Prevenção contra SQL Injection
+* **Front-end & UI:** HTML5, CSS3, SEO, PyQt5 / Qt Designer (Interfaces Desktop Responsivas)
+* **Infraestrutura & Redes:** Windows, Diagnóstico de Redes (Certificações Cisco CCNA / CyberOps)
+* **Em evolução (Roadmap Full Stack):** JavaScript, Django / FastAPI e APIs REST
 
+---
 
-<h2>💡 Interesses Atuais:</h2>
+### 🚀 Projetos em Destaque
 
-Desenvolver Softwares Desktop <br>
-Automação e scripts práticos <br>
-Desenvolvimento Web <br>
+#### 📦 [Sistema de Gestão Comercial](https://github.com)
+Aplicação completa para controle de vendas, estoque, serviços, clientes e funcionários com controle de acesso por nível de usuário (Gerente/Operador).
+* **Destaques técnicos:** Interface desktop responsiva em PyQt5, autenticação de usuários, geração de relatórios/comprovantes e criptografia de dados sensíveis com **SQLCipher**.
+* **Stack:** `Python` `PyQt5` `SQLCipher` `MySQL`
 
-<h2>🛠 Projetos em Destaque</h2>
+#### ⚡ [FastSql — Módulo Utilitário CRUD](https://github.com)
+Biblioteca leve em Python (zero dependências externas) desenvolvida para abstrair e padronizar operações CRUD em SQLite3.
+* **Impacto:** Reduziu em **45,6%** o volume de código de banco de dados em produção, aplicando consultas parametrizadas (`?`) contra SQL Injection e controle automático de transações (`commit`/`rollback`).
+* **Stack:** `Python` `SQLite3` `Clean Code`
 
-📚 GestãoLivraria
-Projeto criado para auxiliar uma livraria na gestão de estoque, pedidos, devoluções e cadastro de clientes.<br>
-Tecnologias: Python, lógica de gerenciamento de dados.<br>
-https://github.com/Patricio-python/GestorLivraria
+#### 🌐 [NetHelper — Diagnóstico de Rede Multiplataforma](https://github.com)
+Ferramenta gráfica para Windows e Linux que centraliza comandos essenciais de diagnóstico de rede local e remota (`ping`, `tracert`, `nslookup`, `netstat`, `arp`).
+* **Stack:** `Python` `PyQt5` `Linux` `Redes`
 
-🔳 QrCode
-Gerador de QR Codes, ideal para aprendizado e automações simples.<br>
-Tecnologias: Python, bibliotecas de QrCode.<br>
-https://github.com/Patricio-python/QrCode
+#### 💻 Projetos Web (Front-end)
+* **[Maricaua Recicla](https://github.io):** Landing page institucional focada na conscientização e recuperação de lixo eletrônico. (`HTML5` `CSS3` `SEO`)
+* **[PC Solidário](https://github.io):** Página de divulgação para projeto social de inclusão digital. (`HTML5` `CSS3`)
+* **[Rachel Trajes Finos](https://github.io):** Vitrine digital responsiva para ateliê de locação de trajes. (`HTML5` `CSS3`)
 
-🗺️ Sites:<br>
-♻️Maricaua Recicla Eletrônicos<br>
-Descrição do site aqui<br>
-🌐 https://patricio-python.github.io/maricauarecicla/ <br> <br>
+---
 
-💻 PC Solidário <br>
-Descrição do site aqui <br>
-🌐 https://patricio-python.github.io/pcsolidario/ <br><br>
+### 📫 Contato
 
-👠 Raquel Trajes Finos <br>
-Descrição do site aqui <br>
-🌐 https://patricio-python.github.io/rachel_trajesfinos/ <br><br>
-
-Tecnologias: HTML5, CSS, SEO
-
-
-<h2>📫 Como me encontrar: <br></h2>
-Linkedin: https://www.linkedin.com/in/luiz-patricio-farias-da-silva/ <br>
-GitHub: https://github.com/Patricio-python
-<!---
-Patricio-python/Patricio-python is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+* **LinkedIn:** [linkedin.com/in/luiz-patricio-farias-da-silva](https://www.linkedin.com/in/luiz-patricio-farias-da-silva/)
